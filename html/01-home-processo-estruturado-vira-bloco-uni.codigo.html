@@ -1,0 +1,33 @@
+<!-- Santos & Zanon · Bloco único de processo · Home
+     Colar em um widget HTML do Elementor, no lugar da seção antiga.
+     As fotos apontam para o GitHub Pages deste material. Depois de subir as fotos na Mídia do WordPress, troque cada src pela URL da Mídia.
+     Ordem das fotos: A6, A7, A11, B5, B1, A12. -->
+<div id="szp-home-processo" class="szp">
+<style>
+#szp-home-processo{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);max-width:1240px;margin:0 auto;border-radius:18px;overflow:hidden;box-shadow:0 18px 50px rgba(3,44,95,.18);background:#0059C8;font-family:"Share Tech",sans-serif}
+#szp-home-processo .tx{padding:56px 52px;display:flex;flex-direction:column;justify-content:center;gap:20px;color:#fff}
+#szp-home-processo .tx h3{font-family:"Zen Dots",sans-serif;font-weight:400;font-size:26px;line-height:1.25;margin:0;color:#fff}
+#szp-home-processo .tx p{font-size:19px;line-height:1.6;margin:0;color:#fff}
+#szp-home-processo .fr{position:relative;min-height:460px;background:#032C5F}
+#szp-home-processo .fr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:0;transition:opacity 1s ease}
+#szp-home-processo .fr img.on{opacity:1}
+#szp-home-processo .bar{position:absolute;left:0;bottom:0;height:4px;background:#fff;width:0}
+@media(max-width:800px){#szp-home-processo{grid-template-columns:1fr}#szp-home-processo .tx{padding:32px 24px}#szp-home-processo .tx h3{font-size:22px}#szp-home-processo .tx p{font-size:17px}#szp-home-processo .fr{min-height:280px}}
+</style>
+<div class="tx"><h3>Do diagnóstico à evolução, cada etapa acompanhada</h3><p>Entendemos os riscos e as necessidades da sua operação, definimos a solução mais adequada ao cenário e implementamos tecnologia e processos de forma integrada. Depois, equipes especializadas monitoram em tempo real, acionam os protocolos conforme a criticidade da ocorrência e entregam relatórios e análises para a operação ficar mais segura a cada ciclo.</p></div>
+<div class="fr">
+  <img src="https://sky0ver21.github.io/sz-ajustes-site/fotos/A6_profissional-em-loco-iscas.jpg" alt="Profissional em LOCO (ISCAS)" class="on">
+  <img src="https://sky0ver21.github.io/sz-ajustes-site/fotos/A7_planejamento-de-rota.jpg" alt="Planejamento de rota" loading="lazy">
+  <img src="https://sky0ver21.github.io/sz-ajustes-site/fotos/A11_instalacao-rastreador.jpg" alt="Instalação de rastreador" loading="lazy">
+  <img src="https://sky0ver21.github.io/sz-ajustes-site/fotos/B5_cpc-em-acao.jpg" alt="CPC em ação" loading="lazy">
+  <img src="https://sky0ver21.github.io/sz-ajustes-site/fotos/B1_parada-programada.jpg" alt="Parada programada" loading="lazy">
+  <img src="https://sky0ver21.github.io/sz-ajustes-site/fotos/A12_monitoramento-24h.jpg" alt="Monitoramento 24H" loading="lazy">
+  <span class="bar"></span>
+</div>
+<script>
+(function(){var r=document.getElementById("szp-home-processo");if(!r)return;var im=r.querySelectorAll(".fr img"),bar=r.querySelector(".bar"),i=0,t;
+function go(){bar.style.transition="none";bar.style.width="0";void bar.offsetWidth;bar.style.transition="width 4s linear";bar.style.width="100%";}
+function start(){go();t=setInterval(function(){im[i].classList.remove("on");i=(i+1)%im.length;im[i].classList.add("on");go();},4000);}
+if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches)start();})();
+</script>
+</div>
